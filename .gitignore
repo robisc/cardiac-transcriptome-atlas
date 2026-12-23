@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# data, models and outputs (not part of the repository)
+data/
+final_data/
+metadata_merged/
+QC/
+scrublet/
+hp_search/
+integrated_data/
+ensembl_releases/
+resources/
+results/
+figures/
+tables/
+hugos.txt
+*.h5ad
+*.hd5f
+*.out
+
+# system files
+.DS_Store
